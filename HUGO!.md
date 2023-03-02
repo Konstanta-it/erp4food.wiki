@@ -75,7 +75,7 @@ git add .
 ```
 - Создание коммита
 ```
-git commit -m "upload"
+git commit -m "init"
 ```
 - Скопировать данные в созданную директорию из склонированного репозитория ERP4FOOD
 <details close>
